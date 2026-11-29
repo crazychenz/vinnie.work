@@ -1,0 +1,50 @@
+---
+// Top-level navigation links (Docusaurus navbar parity), from site.config.mjs.
+import { site } from '../../site.config.mjs';
+
+interface Props {
+  class?: string;
+  /** Hide below Starlight's 50rem breakpoint (links then live in the mobile menu). */
+  desktopOnly?: boolean;
+}
+const current = Astro.url.pathname;
+const isActive = (href: string) => current === href || current.startsWith(`${href}/`);
+---
+
+<nav class:list={['vw-nav', { 'vw-desktop-only': Astro.props.desktopOnly }, Astro.props.class]} aria-label="Main">
+  {
+    site.nav.map(({ label, href }) => (
+      <a href={href} aria-current={isActive(href) ? 'page' : undefined}>
+        {label}
+      </a>
+    ))
+  }
+</nav>
+
+<style>
+  .vw-nav {
+    display: flex;
+    gap: 1.25rem;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .vw-desktop-only {
+    display: none;
+  }
+  @media (min-width: 50rem) {
+    .vw-desktop-only {
+      display: flex;
+    }
+  }
+  .vw-nav a {
+    color: var(--sl-color-gray-2);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: var(--sl-text-sm);
+    white-space: nowrap;
+  }
+  .vw-nav a:hover,
+  .vw-nav a[aria-current='page'] {
+    color: var(--sl-color-accent-high);
+  }
+</style>

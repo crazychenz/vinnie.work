@@ -1,0 +1,18 @@
+---
+// Width toggle + Starlight's default theme select (header and mobile menu).
+import Default from '@astrojs/starlight/components/ThemeSelect.astro';
+import WidthToggle from '../WidthToggle.astro';
+---
+
+<div class="vw-prefs">
+  <WidthToggle />
+  <Default />
+</div>
+
+<style>
+  .vw-prefs {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+</style>

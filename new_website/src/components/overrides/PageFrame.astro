@@ -1,0 +1,20 @@
+---
+// Adds data-full-width for pages with `fullWidth: true` (Docusaurus full_width).
+import Default from '@astrojs/starlight/components/PageFrame.astro';
+
+const fullWidth = Boolean((Astro.locals.starlightRoute.entry.data as { fullWidth?: boolean }).fullWidth);
+---
+
+<div class="vw-frame" data-full-width={fullWidth ? '' : undefined}>
+  <Default>
+    <slot name="header" slot="header" />
+    <slot name="sidebar" slot="sidebar" />
+    <slot />
+  </Default>
+</div>
+
+<style>
+  .vw-frame {
+    display: contents;
+  }
+</style>

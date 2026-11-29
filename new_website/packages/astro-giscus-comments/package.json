@@ -1,0 +1,16 @@
+{
+  "name": "astro-giscus-comments",
+  "version": "0.1.0",
+  "description": "giscus (GitHub Discussions) comments for Astro, placed by a <Comments /> tag in Markdown/MDX. No React.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./index.ts",
+    "./Comments.astro": "./Comments.astro",
+    "./client": "./client.ts",
+    "./markdown": "./markdown.ts",
+    "./shared": "./shared.ts"
+  },
+  "peerDependencies": { "astro": ">=7" },
+  "devDependencies": { "satteri": "*" }
+}

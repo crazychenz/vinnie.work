@@ -1,0 +1,1597 @@
+{
+  "generated": "2026-11-29T17:24:46.138Z",
+  "files": {
+    "blog/2020/09/22/2020-09-22-rel-intro.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-09-22-rel-intro",
+      "title": "REL Intro",
+      "date": "2020-09-22"
+    },
+    "blog/2020/09/23/2020-09-23-brand-debt.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-09-23-brand-debt",
+      "title": "Name Debt? Brand Debt!",
+      "date": "2020-09-23"
+    },
+    "blog/2020/09/26/2020-09-26-vscode-server.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-09-26-vscode-server",
+      "title": "VSCode In The Browser",
+      "date": "2020-09-26"
+    },
+    "blog/2020/10/02/2020-10-02-linux-is-dos.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-10-02-linux-is-dos",
+      "title": "Linux Is DOS: Windows returns to its roots.",
+      "date": "2020-10-02"
+    },
+    "blog/2020/10/04/2020-10-04-whole-stack-full-stack.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-10-04-whole-stack-full-stack",
+      "title": "The Full Stack isn't the Whole Stack.",
+      "date": "2020-10-04"
+    },
+    "blog/2020/10/07/2020-10-07-keyvalues.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-10-07-keyvalues",
+      "title": "Key Values",
+      "date": "2020-10-07"
+    },
+    "blog/2020/10/08/2020-10-08-git-better.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-10-08-git-better",
+      "title": "Git Better",
+      "date": "2020-10-08"
+    },
+    "blog/2020/10/08/2020-10-08-git-master-main-trunk.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-10-08-git-master-main-trunk",
+      "title": "Git master, main, or trunk?",
+      "date": "2020-10-08"
+    },
+    "blog/2020/10/12/2020-10-12-python-wheel-manylinux.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-10-12-python-wheel-manylinux",
+      "title": "Controlling Python Wheel Compatibility",
+      "date": "2020-10-12"
+    },
+    "blog/2020/10/20/2020-10-20-workplace-problems.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-10-20-workplace-problems",
+      "title": "Workplace Problems",
+      "date": "2020-10-20"
+    },
+    "blog/2020/10/22/2020-10-22-vscode-c-debug.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-10-22-vscode-c-debug",
+      "title": "Remote Containerized Debugging with VSCode C/C++",
+      "date": "2020-10-22"
+    },
+    "blog/2020/10/23/2020-10-23-structure-dialog.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-10-23-structure-dialog",
+      "title": "Structured Dialog",
+      "date": "2020-10-23"
+    },
+    "blog/2020/10/27/2020-10-27-terminal-mirroring.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-10-27-terminal-mirroring",
+      "title": "Terminal Collaboration",
+      "date": "2020-10-27"
+    },
+    "blog/2020/11/06/2020-11-06-baremetal-rpi4-setup.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-11-06-baremetal-rpi4-setup",
+      "title": "Bare Metal on Raspberry Pi 4: Getting Started",
+      "date": "2020-11-06"
+    },
+    "blog/2020/11/07/2020-11-07-i-intend-to.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-11-07-i-intend-to",
+      "title": "I intend to ... : Avoid asking for permission.",
+      "date": "2020-11-07"
+    },
+    "blog/2020/11/08/2020-11-08-embedded-primer-buildroot.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-11-08-embedded-primer-buildroot",
+      "title": "Embedded Systems and Cross Compilation Primer",
+      "date": "2020-11-08"
+    },
+    "blog/2020/11/09/2020-11-09-autohotkeys-music-control.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-11-09-autohotkeys-music-control",
+      "title": "AutoHotkeys Music Control",
+      "date": "2020-11-09"
+    },
+    "blog/2020/11/10/2020-11-10-case-styles.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-11-10-case-styles",
+      "title": "Case Styles",
+      "date": "2020-11-10"
+    },
+    "blog/2020/11/14/2020-11-14-build-systems.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-11-14-build-systems",
+      "title": "Build Systems for Embedded Development: From 30000 feet.",
+      "date": "2020-11-14"
+    },
+    "blog/2020/11/17/2020-11-17-cmake-eval.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-11-17-cmake-eval",
+      "title": "Bare Metal CMake Development: Multiple Toolchains and Containers",
+      "date": "2020-11-17"
+    },
+    "blog/2020/11/24/2020-11-24-why-so-hard-tmux-copy-paste.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-11-24-why-so-hard-tmux-copy-paste",
+      "title": "Why so hard?: Remote Tmux Copy/Paste",
+      "date": "2020-11-24"
+    },
+    "blog/2020/11/25/2020-11-25-remote-start-vm.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-11-25-remote-start-vm",
+      "title": "Use Case: You're Away From Home And Your Windows VM Host Reboots",
+      "date": "2020-11-25"
+    },
+    "blog/2020/11/26/2020-11-26-volume-mount-home.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-11-26-volume-mount-home",
+      "title": "Use Case: Running Application Containers With Different Credentials per Project",
+      "date": "2020-11-26"
+    },
+    "blog/2020/12/13/2020-12-13-why-so-hard-building-firmware-without-gnu.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-12-13-why-so-hard-building-firmware-without-gnu",
+      "title": "Why so hard?: Building Firmware Images without GNU",
+      "date": "2020-12-13"
+    },
+    "blog/2020/12/20/2020-12-20-process-who-is-it-good-for.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-12-20-process-who-is-it-good-for",
+      "title": "Process: Who is it good for?",
+      "date": "2020-12-20"
+    },
+    "blog/2020/12/26/2020-12-26-why-so-hard-osx-ssh-access.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-12-26-why-so-hard-osx-ssh-access",
+      "title": "Why so hard?: Access OSX over SSH with non-admin account.",
+      "date": "2020-12-26"
+    },
+    "blog/2020/12/27/2020-12-27-a-simple-busybox-system.md": {
+      "kind": "blog",
+      "permalink": "/blog/2020-12-27-a-simple-busybox-system",
+      "title": "A More Simple Busybox Rootfs",
+      "date": "2020-12-27"
+    },
+    "blog/2021/01/08/2021-01-08-low-level-debuggers.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-01-08-low-level-debuggers",
+      "title": "Low Level Visualization via Debuggers",
+      "date": "2021-01-08"
+    },
+    "blog/2021/01/16/2021-01-16-why-so-hard-qemu-user-network-and-busybox.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-01-16-why-so-hard-qemu-user-network-and-busybox",
+      "title": "Why so hard?: QEmu User Networking and Dropbox",
+      "date": "2021-01-16"
+    },
+    "blog/2021/01/23/2021-01-23-linux-kernel-entropy.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-01-23-linux-kernel-entropy",
+      "title": "Linux Kernel Entropy",
+      "date": "2021-01-23"
+    },
+    "blog/2021/02/01/2021-02-01-componetized-docker.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-02-01-componetized-docker",
+      "title": "Componentized Docker",
+      "date": "2021-02-01"
+    },
+    "blog/2021/02/03/2021-02-03-user-config.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-02-03-user-config",
+      "title": "Put Simply: User Configurations",
+      "date": "2021-02-03"
+    },
+    "blog/2021/02/04/2021-02-04-python-minification.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-02-04-python-minification",
+      "title": "Python Minification",
+      "date": "2021-02-04"
+    },
+    "blog/2021/02/16/2021-02-16-python-plugin-pattern.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-02-16-python-plugin-pattern",
+      "title": "A Python Plugin Pattern",
+      "date": "2021-02-16"
+    },
+    "blog/2021/02/17/2021-02-17-python-workspace-pattern.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-02-17-python-workspace-pattern",
+      "title": "A Python Workspace Pattern",
+      "date": "2021-02-17"
+    },
+    "blog/2021/02/28/2021-02-28-openid-rubegoldberg.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-02-28-openid-rubegoldberg",
+      "title": "Rube Goldberg Machines: OpenID Authentication Process",
+      "date": "2021-02-28"
+    },
+    "blog/2021/03/14/2021-03-14-venvx.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-03-14-venvx",
+      "title": "venvx: Managing Multiple Python *2* Virtual Environments",
+      "date": "2021-03-14"
+    },
+    "blog/2021/03/17/2021-03-17-docker-handholding.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-03-17-docker-handholding",
+      "title": "Docker: Automating the over-the-shoulder Docker setup help.",
+      "date": "2021-03-17"
+    },
+    "blog/2021/03/19/2021-03-19-virtualmachine-to-docker.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-03-19-virtualmachine-to-docker",
+      "title": "Virtual Machine To Docker",
+      "date": "2021-03-19"
+    },
+    "blog/2021/03/31/2021-03-31-docker-helper-scripts.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-03-31-docker-helper-scripts",
+      "title": "Docker Run Helper Script",
+      "date": "2021-03-31"
+    },
+    "blog/2021/04/02/2021-04-02-ft2232h-rpi4.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-04-02-ft2232h-rpi4",
+      "title": "Baremetal Raspberry Pi 4 with FT2232H",
+      "date": "2021-04-02"
+    },
+    "blog/2021/04/19/2021-04-19-shellscipt-gethostbyname.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-04-19-shellscipt-gethostbyname",
+      "title": "Versatile networking shell scripts with gethostbyname() and ip_route_addr().",
+      "date": "2021-04-19"
+    },
+    "blog/2021/04/20/2021-04-20-multiline-bash-argument.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-04-20-multiline-bash-argument",
+      "title": "Why So Hard?: Multi-line bash argument.",
+      "date": "2021-04-20"
+    },
+    "blog/2021/05/15/2021-05-15-github-jenkins-docker-oh-my.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-05-15-github-jenkins-docker-oh-my",
+      "title": "Github Webhooks, Jenkins, and Docker Oh My.",
+      "date": "2021-05-15"
+    },
+    "blog/2021/05/22/2021-05-22-why-so-hard-comfortable-blogging.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-05-22-why-so-hard-comfortable-blogging",
+      "title": "Why so hard? Comfortable Blogging",
+      "date": "2021-05-22"
+    },
+    "blog/2021/06/11/2021-06-11-blog-engine-take-3.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-06-11-blog-engine-take-3",
+      "title": "Blog Engine ... Take 3",
+      "date": "2021-06-11"
+    },
+    "blog/2021/08/10/2021-08-10-uh-oh.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-08-10-uh-oh",
+      "title": "Uh Oh, The Blog Is Doing That Thing...",
+      "date": "2021-08-10"
+    },
+    "blog/2021/08/14/2021-08-14-playing-with-rpi4-tft.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-08-14-playing-with-rpi4-tft",
+      "title": "Playing With RPi 4 TFT Display and Buttons",
+      "date": "2021-08-14"
+    },
+    "blog/2021/08/19/2021-08-19-docker-without-volume-mounting.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-08-19-docker-without-volume-mounting",
+      "title": "Docker Without Volume Mounting",
+      "date": "2021-08-19"
+    },
+    "blog/2021/08/24/2021-08-24-vscode-doesnt-work-in-32bits.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-08-24-vscode-doesnt-work-in-32bits",
+      "title": "VSCode Doesn't Work In 32bits!",
+      "date": "2021-08-24"
+    },
+    "blog/2021/09/07/2021-09-07-getting-started-with-faasd.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-09-07-getting-started-with-faasd",
+      "title": "Getting Started With faasd",
+      "date": "2021-09-07"
+    },
+    "blog/2021/09/10/2021-09-10-the-husk-of-a-reference.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-09-10-the-husk-of-a-reference",
+      "title": "The Husk of a Reference",
+      "date": "2021-09-10"
+    },
+    "blog/2021/09/18/2021-09-18-why-so-hard-testing-with-es6-imports.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-09-18-why-so-hard-testing-with-es6-imports",
+      "title": "Why So Hard?: Testing with ES6 imports in NodeJS.",
+      "date": "2021-09-18"
+    },
+    "blog/2021/11/04/2021-11-04-why-so-hard-buildkit-to-local-registry.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-11-04-why-so-hard-buildkit-to-local-registry",
+      "title": "Why So Hard?: BuildKit to Local Repository.",
+      "date": "2021-11-04"
+    },
+    "blog/2021/12/01/2021-12-01-motherboard-jerry-rigging.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-12-01-motherboard-jerry-rigging",
+      "title": "Motherboard Jerry Rigging",
+      "date": "2021-12-01"
+    },
+    "blog/2021/12/03/2021-12-03-managing-slides-with-mdx.md": {
+      "kind": "blog",
+      "permalink": "/blog/2021-12-03-managing-slides-with-mdx",
+      "title": "Managing Slides With MDX",
+      "date": "2021-12-03"
+    },
+    "blog/2022/01/02/2022-01-02-pass-on-self-hosted-paas.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022/01/02/2022/01/02/pass-on-self-hosted-paas",
+      "title": "pass-on-self-hosted-paas",
+      "date": "2022-01-02"
+    },
+    "blog/2022/02/03/2022-02-03-where-did-all-the-space-go.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-02-03-where-did-all-the-space-go",
+      "title": "Where did all the space go?",
+      "date": "2022-02-03"
+    },
+    "blog/2022/02/04/2022-02-04-raspberry-pi-4-usb-c-fallout.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-02-04-raspberry-pi-4-usb-c-fallout",
+      "title": "Raspberry Pi USB-C Fallout",
+      "date": "2022-02-04"
+    },
+    "blog/2022/03/04/2022-03-04-raspberry-pi-4-i2c-without-drivers.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-03-04-raspberry-pi-4-i2c-without-drivers",
+      "title": "Raspberry Pi 4 I2C Without Drivers",
+      "date": "2022-03-04"
+    },
+    "blog/2022/04/30/2022-04-30-static-builds.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-04-30-static-builds",
+      "title": "My Obsession With Static Builds",
+      "date": "2022-04-30"
+    },
+    "blog/2022/05/01/2022-05-01-building-to-the-version-generation.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-05-01-building-to-the-version-generation",
+      "title": "Building To The Version Generation",
+      "date": "2022-05-01"
+    },
+    "blog/2022/09/09/2022-09-09-ifconfig-is-dead.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-09-09-ifconfig-is-dead",
+      "title": "ifconfig is dead",
+      "date": "2022-09-09"
+    },
+    "blog/2022/09/16/2022-09-16-translating-useable-pdfs.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-09-16-translating-useable-pdfs",
+      "title": "Translating useable PDFs",
+      "date": "2022-09-16"
+    },
+    "blog/2022/09/23/2022-09-23-adfree-blog-comments-giscus.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-09-23-adfree-blog-comments-giscus",
+      "title": "Ad-free Blog Comments? Giscus!",
+      "date": "2022-09-23"
+    },
+    "blog/2022/11/03/2022-11-03-vscode-with-corporate-overlords.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-11-03-vscode-with-corporate-overlords",
+      "title": "Running VSCode with Corporate Overlords",
+      "date": "2022-11-03"
+    },
+    "blog/2022/12/02/2022-12-02-docker-image-squashing.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-12-02-docker-image-squashing",
+      "title": "Docker Image Squashing",
+      "date": "2022-12-02"
+    },
+    "blog/2022/12/11/2022-12-11-building-expo-locally.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-12-02-building-expo-locally",
+      "title": "Building Expo (SDK46) Locally",
+      "date": "2022-12-11"
+    },
+    "blog/2022/12/15/2022-12-15-docker-localhost.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-12-15-docker-localhost",
+      "title": "Accessing dockerd host from Docker container",
+      "date": "2022-12-15"
+    },
+    "blog/2022/12/16/2022-12-16-nginx-package-caching.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-12-16-conditional-nginx-package-caching",
+      "title": "Conditional Nginx Package Caching",
+      "date": "2022-12-16"
+    },
+    "blog/2022/12/23/2022-12-23-preconfigured-vscode-layout.md": {
+      "kind": "blog",
+      "permalink": "/blog/2022-12-23-preconfigured-vscode-layout",
+      "title": "Preconfigured VSCode Layout (as End User GUI)",
+      "date": "2022-12-23"
+    },
+    "blog/2023/01/06/2023-01-06-password-manager-ground-rules.md": {
+      "kind": "blog",
+      "permalink": "/blog/2023-01-06-password-manager-ground-rules",
+      "title": "Password Manager Ground Rules",
+      "date": "2023-01-06"
+    },
+    "blog/2023/01/28/2023-01-28-sudo-with-ssh-keys.md": {
+      "kind": "blog",
+      "permalink": "/blog/2023-01-28-sudo-with-ssh-keys",
+      "title": "sudo with SSH Keys",
+      "date": "2023-01-28"
+    },
+    "blog/2023/02/03/2023-02-03-vinnies-kubernetes-overview.md": {
+      "kind": "blog",
+      "permalink": "/blog/2023-02-03-vinnies-kubernetes-overview",
+      "title": "Vinnie's Kubernetes Overview",
+      "date": "2023-02-03"
+    },
+    "blog/2023/02/04/2023-02-04-vinnies-single-node-paas.md": {
+      "kind": "blog",
+      "permalink": "/blog/2023-02-04-vinnies-single-node-paas",
+      "title": "Vinnie's Single Node PaaS",
+      "date": "2023-02-04"
+    },
+    "blog/2023/02/05/2023-02-05-inspecting-kubernetes.md": {
+      "kind": "blog",
+      "permalink": "/blog/2023-02-05-inspecting-kubernetes",
+      "title": "Inspecting Kubernetes (the Workshop)",
+      "date": "2023-02-05"
+    },
+    "blog/2023/06/02/2023-06-02-k3s-coredns-issue.md": {
+      "kind": "blog",
+      "permalink": "/blog/2023-06-02-k3s-coredns-issue",
+      "title": "K3S CoreDNS Issue",
+      "date": "2023-06-02"
+    },
+    "blog/2023/09/15/2023-09-15-infection-of-2fa.md": {
+      "kind": "blog",
+      "permalink": "/blog/2023-09-15-infection-of-2fa",
+      "title": "Infection of 2FA",
+      "date": "2023-09-15"
+    },
+    "blog/2024/01/03/2024-01-03-vmware-17-networking.md": {
+      "kind": "blog",
+      "permalink": "/blog/2024-01-03-vmware-17-networking",
+      "title": "VMWare 17 Networking (on Windows 11)",
+      "date": "2024-01-03"
+    },
+    "blog/2024/01/05/2024-01-05-caddy-is-better.md": {
+      "kind": "blog",
+      "permalink": "/blog/2024-01-05-caddy-is-better",
+      "title": "Caddy Is Better?",
+      "date": "2024-01-05"
+    },
+    "blog/2024/03/15/2024-03-15-auto-start.md": {
+      "kind": "blog",
+      "permalink": "/blog/2024-03-15-auto-start",
+      "title": "Auto Start",
+      "date": "2024-03-15"
+    },
+    "blog/2024/03/31/2024-03-31-full-packet-capture.md": {
+      "kind": "blog",
+      "permalink": "/blog/2024-03-31-full-packet-capture",
+      "title": "Full Packet Capture",
+      "date": "2024-03-31"
+    },
+    "blog/2024/04/27/2024-04-27-scp-bg3-saves.md": {
+      "kind": "blog",
+      "permalink": "/blog/2024-04-27-scp-bg3-saves",
+      "title": "SCP Baulder's Gate 3 Saves",
+      "date": "2024-04-27"
+    },
+    "blog/2024/05/24/2024-05-24-self-extracting-tarfiles.md": {
+      "kind": "blog",
+      "permalink": "/blog/2024-05-24-self-extracting-tarfiles",
+      "title": "Self Extracting Tar Files",
+      "date": "2024-05-24"
+    },
+    "blog/2024/06/21/2024-06-21-gitsops-is-not-trivial.md": {
+      "kind": "blog",
+      "permalink": "/blog/2024-06-21-gitsops-is-not-trivial",
+      "title": "GitOps Is _Not_ Trivial",
+      "date": "2024-06-21"
+    },
+    "blog/2024/06/29/2024-06-29-controlling-vscode-from-tmux.md": {
+      "kind": "blog",
+      "permalink": "/blog/2024-06-29-controlling-vscode-from-tmux",
+      "title": "Controlling VSCode From Tmux",
+      "date": "2024-06-29"
+    },
+    "blog/2025/01/07/2025-01-07-debian-static-ips.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-01-07-debian-static-ips",
+      "title": "Debian Static IP Configuration",
+      "date": "2025-01-07"
+    },
+    "blog/2025/01/11/2025-01-11-neovim-is-meh.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-01-11-neovim-is-meh",
+      "title": "NeoVim is Meh",
+      "date": "2025-01-11"
+    },
+    "blog/2025/05/08/2025-05-08-ipv4-preferred-over-ipv6.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-05-08-ipv4-preferred-over-ipv6",
+      "title": "IPv4 Preferred Over IPv6",
+      "date": "2025-05-08"
+    },
+    "blog/2025/06/09/2025-06-09-portable-tmux-and-nvim.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-06-09-portable-tmux-and-nvim",
+      "title": "Portable Tmux & Neovim",
+      "date": "2025-06-09"
+    },
+    "blog/2025/06/16/2025-06-16-partial-json-parsing.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-06-16-partial-json-parsing",
+      "title": "Partial JSON Parsing",
+      "date": "2025-06-16"
+    },
+    "blog/2025/06/29/2025-06-29-destop-managers-overrated.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-06-29-desktop-managers-overrated",
+      "title": "Desktop Managers are overrated.",
+      "date": "2025-06-29"
+    },
+    "blog/2025/07/10/2025-07-10-shared-python-states-and-repl.md": {
+      "kind": "blog",
+      "permalink": "/blog/shared-python-states-and-repl",
+      "title": "Shared Python States & REPL",
+      "date": "2025-07-10"
+    },
+    "blog/2025/08/03/2025-08-03-managing-neovim.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-08-03-managing-neovim",
+      "title": "Managing Neovim Dependencies",
+      "date": "2025-08-03"
+    },
+    "blog/2025/08/04/2025-08-04-not-a-socket-ssh-noise.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-08-04-not-a-socket-ssh-noise.md",
+      "title": "SSH Noise: Not a socket.",
+      "date": "2025-08-04"
+    },
+    "blog/2025/10/06/2025-10-06-python-repl.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-10-06-python-repl",
+      "title": "Interactive Consoles/REPLs of Python",
+      "date": "2025-10-06"
+    },
+    "blog/2025/10/13/2025-10-13-awaitable-python-repl.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-10-13-python-repl",
+      "title": "await-able Python REPL",
+      "date": "2025-10-13"
+    },
+    "blog/2025/11/2025-11-26-plasma-wayland-window-management.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-11-26-plasma-wayland-window-management",
+      "title": "Plasma 6 (Wayland) Window Management",
+      "date": "2025-11-26"
+    },
+    "blog/2025/11/2025-11-27-peeking-at-others-toolboxes.md": {
+      "kind": "blog",
+      "permalink": "/blog/2025-11-27-peeking-at-others-toolboxes",
+      "title": "Peeking At Other's Toolboxes",
+      "date": "2025-11-27"
+    },
+    "blog/2026/02/2026-02-02-better-do-file.md": {
+      "kind": "blog",
+      "permalink": "/blog/2026-02-02-better-do-file",
+      "title": "A Better Do File",
+      "date": "2026-02-02"
+    },
+    "blog/2026/02/2026-02-18-firecracker-faster-huh-how-why.md": {
+      "kind": "blog",
+      "permalink": "/blog/2026-02-18-firecracker-faster-huh-how-why",
+      "title": "\"Firecracker faster than QEmu!\" Huh? How? Why?",
+      "date": "2026-02-18"
+    },
+    "blog/2026/04/2026-04-17-purging-snap-forever.md": {
+      "kind": "blog",
+      "permalink": "/blog/2026-04-17-purging-snap-forever",
+      "title": "Purging Snap Forever",
+      "date": "2026-04-17"
+    },
+    "docs/AndroidApplicationAnalysis/0-purpose.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/purpose",
+      "title": "purpose"
+    },
+    "docs/AndroidApplicationAnalysis/1-initial-app-inspect.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/initial-app-inspect",
+      "title": "initial-app-inspect"
+    },
+    "docs/AndroidApplicationAnalysis/10-dynamic-with-jdwp.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/dynamic-with-jdwp",
+      "title": "dynamic-with-jdwp"
+    },
+    "docs/AndroidApplicationAnalysis/11-aosp.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/aosp",
+      "title": "aosp"
+    },
+    "docs/AndroidApplicationAnalysis/12-dalvik-debugger.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/dalvik-debugger",
+      "title": "dalvik-debugger"
+    },
+    "docs/AndroidApplicationAnalysis/13-additional-topics.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/additional-topics",
+      "title": "additional-topics"
+    },
+    "docs/AndroidApplicationAnalysis/14-realistic-use-case.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/realistic-use-case",
+      "title": "realistic-use-case"
+    },
+    "docs/AndroidApplicationAnalysis/2-initial-platform-inspect.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/initial-platform-inspect",
+      "title": "initial-platform-inspect"
+    },
+    "docs/AndroidApplicationAnalysis/3-setup-adb-environment.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/setup-adb-environment",
+      "title": "setup-adb-environment"
+    },
+    "docs/AndroidApplicationAnalysis/4-setup-emulator.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/setup-emulator",
+      "title": "setup-emulator"
+    },
+    "docs/AndroidApplicationAnalysis/5-sniffing-app-net-traffic.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/sniffing-app-net-traffic",
+      "title": "sniffing-app-net-traffic"
+    },
+    "docs/AndroidApplicationAnalysis/6-building-an-apk.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/building-an-apk",
+      "title": "building-an-apk"
+    },
+    "docs/AndroidApplicationAnalysis/7-static-apk-analysis.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/static-apk-analysis",
+      "title": "static-apk-analysis"
+    },
+    "docs/AndroidApplicationAnalysis/8-dynamic-with-frida.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/dynamic-with-frida",
+      "title": "dynamic-with-frida"
+    },
+    "docs/AndroidApplicationAnalysis/9-change-release-apk.md": {
+      "kind": "docs",
+      "permalink": "/docs/AndroidApplicationAnalysis/change-release-apk",
+      "title": "change-release-apk"
+    },
+    "docs/Collections/BinaryAnalysis.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/BinaryAnalysis",
+      "title": "Binary Analysis"
+    },
+    "docs/Collections/CLISnippets/gitacp.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/CLISnippets/gitacp",
+      "title": "gitacp"
+    },
+    "docs/Collections/CLISnippets/Kubernetes.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/CLISnippets/Kubernetes",
+      "title": "Kubernetes CLI Snippets"
+    },
+    "docs/Collections/CLISnippets/OpenSSL.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/CLISnippets/OpenSSL",
+      "title": "OpenSSL Overview"
+    },
+    "docs/Collections/CLISnippets/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/CLISnippets/Overview",
+      "title": "CLI Snippets Overview"
+    },
+    "docs/Collections/ContainerImages/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ContainerImages/Overview",
+      "title": "Container Images Overview"
+    },
+    "docs/Collections/Containers.mdx": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/Containers",
+      "title": "Container Collections"
+    },
+    "docs/Collections/CopiedGists/arm-on-qemu-for-debian-ubuntu.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/CopiedGists/arm-on-qemu-for-debian-ubuntu",
+      "title": "Emulating ARM with QEMU on Debian/Ubuntu"
+    },
+    "docs/Collections/CopiedGists/save-web-crypto-keys-indexeddb.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/CopiedGists/save-web-crypto-keys-indexeddb",
+      "title": "Saving Web Crypto Keys using indexedDB"
+    },
+    "docs/Collections/CopiedGists/self-publishing-notes.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/CopiedGists/self-publishing-notes",
+      "title": "Self-Publishing via Markdown"
+    },
+    "docs/Collections/CopiedGists/self-signed-cert-with-root-ca.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/CopiedGists/self-signed-cert-with-root-ca",
+      "title": "Self Signed Certificate with Custom Root CA"
+    },
+    "docs/Collections/CopiedGists/simple-python3-debug-server.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/CopiedGists/simple-python3-debug-server",
+      "title": "Simple Python 3 HTTP server for logging all GET and POST requests"
+    },
+    "docs/Collections/Gists.mdx": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/Gists",
+      "title": "Container Collections"
+    },
+    "docs/Collections/LearningUnreal.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/LearningUnreal",
+      "title": "Learning Unreal"
+    },
+    "docs/Collections/MarkupLanguageTools.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/MarkupLanguageTools",
+      "title": "Markup Language Tools"
+    },
+    "docs/Collections/Overview.mdx": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/Overview",
+      "title": "Collections Overview"
+    },
+    "docs/Collections/Systems/overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/Systems/overview",
+      "title": "System Details"
+    },
+    "docs/Collections/Systems/RPi4Raspian/overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/Systems/RPi4Raspian/overview",
+      "title": "Raspberry Pi 4 w/ Raspbian"
+    },
+    "docs/Collections/Systems/RPi4Raspian/uboot.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/Systems/RPi4Raspian/uboot",
+      "title": "U-Boot On RPi4"
+    },
+    "docs/Collections/Systems/WRT54GS_OpenWRT/overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/Systems/WRT54GS_OpenWRT/overview",
+      "title": "Linksys WRT54GS"
+    },
+    "docs/Collections/TerminalConfigurations/BashConfigurations.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/TerminalConfigurations/BashConfigurations",
+      "title": "Bash Configurations"
+    },
+    "docs/Collections/TerminalConfigurations/DebianConfigurations.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/TerminalConfigurations/DebianConfigurations",
+      "title": "Debian Configurations"
+    },
+    "docs/Collections/TerminalConfigurations/GitConfigurations.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/TerminalConfigurations/GitConfigurations",
+      "title": "Git Configurations"
+    },
+    "docs/Collections/TerminalConfigurations/TmuxConfigurations.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/TerminalConfigurations/TmuxConfigurations",
+      "title": "Tmux Configurations"
+    },
+    "docs/Collections/TerminalConfigurations/VimConfigurations.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/TerminalConfigurations/VimConfigurations",
+      "title": "Vim Configurations"
+    },
+    "docs/Collections/TerminalConfigurations/YaziConfiguration.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/TerminalConfigurations/YaziConfiguration",
+      "title": "Yazi"
+    },
+    "docs/Collections/ToolsAndTechnique/AutoStart.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/AutoStart",
+      "title": "Auto-Start Conventions"
+    },
+    "docs/Collections/ToolsAndTechnique/Commenting.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Commenting",
+      "title": "Commenting"
+    },
+    "docs/Collections/ToolsAndTechnique/CorneKeyboard.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/CorneKeyboard",
+      "title": "Corne Split Keyboard"
+    },
+    "docs/Collections/ToolsAndTechnique/DockerDevEnvBoilerplate.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/DockerDevEnvBoilerplate",
+      "title": "Docker Developer Environment Boilerplate"
+    },
+    "docs/Collections/ToolsAndTechnique/DownloadingUrls.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/DownloadingUrls",
+      "title": "Downloading Urls"
+    },
+    "docs/Collections/ToolsAndTechnique/Emulation/Approaches.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Emulation/Approaches",
+      "title": "Approaches"
+    },
+    "docs/Collections/ToolsAndTechnique/Emulation/ARM32.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Emulation/ARM32",
+      "title": "ARM32"
+    },
+    "docs/Collections/ToolsAndTechnique/Emulation/ARM64.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Emulation/ARM64",
+      "title": "ARM64"
+    },
+    "docs/Collections/ToolsAndTechnique/Emulation/Firmadyne.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Emulation/Firmadyne",
+      "title": "Firmadyne"
+    },
+    "docs/Collections/ToolsAndTechnique/Emulation/MIPS32.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Emulation/MIPS32",
+      "title": "MIPS32"
+    },
+    "docs/Collections/ToolsAndTechnique/Emulation/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Emulation/Overview",
+      "title": "Overview"
+    },
+    "docs/Collections/ToolsAndTechnique/GenerationalCompilation.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/GenerationalCompilation",
+      "title": "GenerationalCompilation"
+    },
+    "docs/Collections/ToolsAndTechnique/Godot4-isms.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Godot4-isms",
+      "title": "Godot_4-isms"
+    },
+    "docs/Collections/ToolsAndTechnique/Hypervisors.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Hypervisors",
+      "title": "Hypervisors"
+    },
+    "docs/Collections/ToolsAndTechnique/NvmOnWindows.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/NvmOnWindows",
+      "title": "NVM On Windows"
+    },
+    "docs/Collections/ToolsAndTechnique/OfflineVSCodeServerInstall.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/OfflineVSCodeServerInstall",
+      "title": "Offline VSCode Server Install"
+    },
+    "docs/Collections/ToolsAndTechnique/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Overview",
+      "title": "Env & Workflow Overview"
+    },
+    "docs/Collections/ToolsAndTechnique/RancherSetup.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/RancherSetup",
+      "title": "Rancher Single Node Setup"
+    },
+    "docs/Collections/ToolsAndTechnique/ToolchainMap.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/ToolchainMap",
+      "title": "Overview"
+    },
+    "docs/Collections/ToolsAndTechnique/Toolchains/GNU.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Toolchains/GNU",
+      "title": "GNU"
+    },
+    "docs/Collections/ToolsAndTechnique/Toolchains/LLVM.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Toolchains/LLVM",
+      "title": "LLVM"
+    },
+    "docs/Collections/ToolsAndTechnique/Toolchains/MSVC.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Toolchains/MSVC",
+      "title": "MSVC"
+    },
+    "docs/Collections/ToolsAndTechnique/Toolchains/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/Toolchains/Overview",
+      "title": "Toolchains"
+    },
+    "docs/Collections/ToolsAndTechnique/UbuntuInstallNotes.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/UbuntuInstallNotes",
+      "title": "Ubuntu Install Notes"
+    },
+    "docs/Collections/ToolsAndTechnique/VirtualBoxService.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/VirtualBoxService",
+      "title": "VirtualBox Service"
+    },
+    "docs/Collections/ToolsAndTechnique/WhereIsMyData.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/WhereIsMyData",
+      "title": "Where Is My Data?"
+    },
+    "docs/Collections/ToolsAndTechnique/WindowsInstallNotes.md": {
+      "kind": "docs",
+      "permalink": "/docs/Collections/ToolsAndTechnique/WindowsInstallNotes",
+      "title": "Microsoft Windows Install Notes"
+    },
+    "docs/EmbeddedSystemsAnalysis/Application/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Application/Overview",
+      "title": "Overview"
+    },
+    "docs/EmbeddedSystemsAnalysis/Application/TheStory.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Application/TheStory",
+      "title": "Story 1 - The Backup Appliance"
+    },
+    "docs/EmbeddedSystemsAnalysis/Application/TheStory2.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Application/TheStory2",
+      "title": "Story 2 - The HTTP Status Provider"
+    },
+    "docs/EmbeddedSystemsAnalysis/Application/TheStory3.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Application/TheStory3",
+      "title": "Story 3 - The Cyber Criminal"
+    },
+    "docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/EndUserFunctionality.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/EndUserFunctionality",
+      "title": "👤 End User Functionality"
+    },
+    "docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/Overview",
+      "title": "Overview"
+    },
+    "docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/RadioEmissionAnalysis.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/RadioEmissionAnalysis",
+      "title": "📻 Radio Emission Analysis"
+    },
+    "docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/UnrestrictedAccess.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/UnrestrictedAccess",
+      "title": "🔓 Unrestricted Access"
+    },
+    "docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/WiredNetworkAnalysis.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/WiredNetworkAnalysis",
+      "title": "🏃 Wired Network Analysis"
+    },
+    "docs/EmbeddedSystemsAnalysis/Firmware/Analysis.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Firmware/Analysis",
+      "title": "🔍 Analysis"
+    },
+    "docs/EmbeddedSystemsAnalysis/Firmware/Architectures.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Firmware/Architectures",
+      "title": "🐱‍🏍 MCU Architectures 🦸"
+    },
+    "docs/EmbeddedSystemsAnalysis/Firmware/ARM926EJ-S.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Firmware/ARM926EJ-S",
+      "title": "💪 ARM926EJ-S"
+    },
+    "docs/EmbeddedSystemsAnalysis/Firmware/ARMv5TEJBoot.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Firmware/ARMv5TEJBoot",
+      "title": "ARMv5TEJBoot"
+    },
+    "docs/EmbeddedSystemsAnalysis/Firmware/BareMetalBinary.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Firmware/BareMetalBinary",
+      "title": "🔗 Bare Metal Binary"
+    },
+    "docs/EmbeddedSystemsAnalysis/Firmware/CortexA72.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Firmware/CortexA72",
+      "title": "💪 ARM Cortex-A72"
+    },
+    "docs/EmbeddedSystemsAnalysis/Firmware/Integration.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Firmware/Integration",
+      "title": "📐 Integration"
+    },
+    "docs/EmbeddedSystemsAnalysis/Firmware/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Firmware/Overview",
+      "title": "Overview"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareInternals/DigitalLogic.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareInternals/DigitalLogic",
+      "title": "Digital Logic"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareInternals/JtagAccess.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareInternals/JtagAccess",
+      "title": "🏷️ JTAG: IEEE 1149.1"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareInternals/Memory.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareInternals/Memory",
+      "title": "🧠 Memories"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareInternals/OpenOCDWithRpi4.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareInternals/OpenOCDWithRpi4",
+      "title": "🏷️ (LAB) OpenOCD with RaspberryPi 4"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareInternals/PinConfiguration.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareInternals/PinConfiguration",
+      "title": "📍 LAB: Pin Configuration"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareInternals/PracticalEE.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareInternals/PracticalEE",
+      "title": "Practical EE"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareInternals/SPI.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareInternals/SPI",
+      "title": "🐱‍👤 (LAB) SPI: Serial Peripheral Interface"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/DigitalSignals.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/DigitalSignals",
+      "title": "Digital Signals"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/I2C.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/I2C",
+      "title": "I2C: Inter-Integrated Circuit"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/I2CLab.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/I2CLab",
+      "title": "Lab: I2C / TWI"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/Overview",
+      "title": "Overview"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/Power.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/Power",
+      "title": "🔌 Power 🔋"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/SerialAccess.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/SerialAccess",
+      "title": "TTL: Serial Access"
+    },
+    "docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/SerialAccessLab.mdx": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/SerialAccessLab",
+      "title": "Lab: TTL with Logic Analyzer"
+    },
+    "docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/Disassembly.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/Disassembly",
+      "title": "⚒️ Prereq: Disassembly"
+    },
+    "docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/ExampleExternalAnalysis.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/ExampleExternalAnalysis",
+      "title": "Example External Analysis"
+    },
+    "docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/ExampleInternalAnalysis.mdx": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/ExampleInternalAnalysis",
+      "title": "Example Internal Analysis"
+    },
+    "docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/External_Analysis.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/External_Analysis",
+      "title": "👀 External Analysis"
+    },
+    "docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/Handling_Hardware.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/Handling_Hardware",
+      "title": "💥 Prereq: Handling Hardware"
+    },
+    "docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/InternalVisualInspection.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/InternalVisualInspection",
+      "title": "🔬 Internal Visual Inspection"
+    },
+    "docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/Overview",
+      "title": "Overview"
+    },
+    "docs/EmbeddedSystemsAnalysis/Meta/Agenda.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Meta/Agenda",
+      "title": "Agenda"
+    },
+    "docs/EmbeddedSystemsAnalysis/Meta/FeedbackToAddress.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Meta/FeedbackToAddress",
+      "title": "Feedback To Address"
+    },
+    "docs/EmbeddedSystemsAnalysis/Meta/HowToRead.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Meta/HowToRead",
+      "title": "How To Read"
+    },
+    "docs/EmbeddedSystemsAnalysis/Meta/Labs.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Meta/Labs",
+      "title": "Labs"
+    },
+    "docs/EmbeddedSystemsAnalysis/Meta/LearningStrategies.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Meta/LearningStrategies",
+      "title": "Learning Strategies"
+    },
+    "docs/EmbeddedSystemsAnalysis/Meta/MaterialList.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Meta/MaterialList",
+      "title": "Material List"
+    },
+    "docs/EmbeddedSystemsAnalysis/Meta/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Meta/Overview",
+      "title": "Overview"
+    },
+    "docs/EmbeddedSystemsAnalysis/Meta/Pre-requisites.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Meta/Pre-requisites",
+      "title": "Pre-Requisites"
+    },
+    "docs/EmbeddedSystemsAnalysis/Meta/SoftwareTools.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Meta/SoftwareTools",
+      "title": "Software Tools"
+    },
+    "docs/EmbeddedSystemsAnalysis/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/Overview",
+      "title": "Embedded Systems Analysis"
+    },
+    "docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/BuildingARootfs.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/BuildingARootfs",
+      "title": "Lab: Building A Root Filesystem"
+    },
+    "docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/BuildingAToolchain.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/BuildingAToolchain",
+      "title": "🛠️ Lab: Building A Toolchain"
+    },
+    "docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/GnuToolchain.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/GnuToolchain",
+      "title": "🔨 GNU Toolchain"
+    },
+    "docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/Overview",
+      "title": "Overview"
+    },
+    "docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/PhysicalMemory.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/PhysicalMemory",
+      "title": "Lab: Physical Memory"
+    },
+    "docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/SystemIo.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/SystemIo",
+      "title": "🇮🇴 System IO"
+    },
+    "docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/Toolchains.md": {
+      "kind": "docs",
+      "permalink": "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/Toolchains",
+      "title": "🧰 Toolchains"
+    },
+    "docs/GitOpsDrivenStack/initial/os_install.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/initial/os_install",
+      "title": "OS Install"
+    },
+    "docs/GitOpsDrivenStack/initial/services/baselined.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/initial/services/baselined",
+      "title": "Baselined with CICD"
+    },
+    "docs/GitOpsDrivenStack/initial/services/caddy.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/initial/services/caddy",
+      "title": "HTTP & CA"
+    },
+    "docs/GitOpsDrivenStack/initial/services/dnsmasq.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/initial/services/dnsmasq",
+      "title": "DNS"
+    },
+    "docs/GitOpsDrivenStack/initial/services/gitea.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/initial/services/gitea",
+      "title": "Gitea"
+    },
+    "docs/GitOpsDrivenStack/initial/services/overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/initial/services/overview",
+      "title": "Services Synopsis"
+    },
+    "docs/GitOpsDrivenStack/initial/services/words.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/initial/services/words",
+      "title": "Passwords"
+    },
+    "docs/GitOpsDrivenStack/manual/docusaurus.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/manual/docusaurus",
+      "title": "Initializing Docusaurus"
+    },
+    "docs/GitOpsDrivenStack/manual/firstcicd.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/manual/firstcicd",
+      "title": "Lab Manual CICD"
+    },
+    "docs/GitOpsDrivenStack/manual/gitearunners.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/manual/gitearunners",
+      "title": "Gitea Runner for CICD"
+    },
+    "docs/GitOpsDrivenStack/manual/philosophy.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/manual/philosophy",
+      "title": "My Documentation Philosophy"
+    },
+    "docs/GitOpsDrivenStack/plan.md": {
+      "kind": "docs",
+      "permalink": "/docs/GitOpsDrivenStack/plan",
+      "title": "Plan"
+    },
+    "docs/Inform.md": {
+      "kind": "docs",
+      "permalink": "/docs/Inform",
+      "title": "To Inform"
+    },
+    "docs/ProblemBook/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/ProblemBook/Overview",
+      "title": "Problem Book Overview"
+    },
+    "docs/story.md": {
+      "kind": "docs",
+      "permalink": "/docs/story",
+      "title": "The Story"
+    },
+    "docs/Stream.md": {
+      "kind": "docs",
+      "permalink": "/docs/Stream",
+      "title": "Stream"
+    },
+    "docs/ThirdParty/Overview.md": {
+      "kind": "docs",
+      "permalink": "/docs/ThirdParty/Overview",
+      "title": "Overview"
+    }
+  },
+  "sitemap": [
+    "/",
+    "/about",
+    "/blog",
+    "/blog/2020-09-22-rel-intro",
+    "/blog/2020-09-23-brand-debt",
+    "/blog/2020-09-26-vscode-server",
+    "/blog/2020-10-02-linux-is-dos",
+    "/blog/2020-10-04-whole-stack-full-stack",
+    "/blog/2020-10-07-keyvalues",
+    "/blog/2020-10-08-git-better",
+    "/blog/2020-10-08-git-master-main-trunk",
+    "/blog/2020-10-12-python-wheel-manylinux",
+    "/blog/2020-10-20-workplace-problems",
+    "/blog/2020-10-22-vscode-c-debug",
+    "/blog/2020-10-23-structure-dialog",
+    "/blog/2020-10-27-terminal-mirroring",
+    "/blog/2020-11-06-baremetal-rpi4-setup",
+    "/blog/2020-11-07-i-intend-to",
+    "/blog/2020-11-08-embedded-primer-buildroot",
+    "/blog/2020-11-09-autohotkeys-music-control",
+    "/blog/2020-11-10-case-styles",
+    "/blog/2020-11-14-build-systems",
+    "/blog/2020-11-17-cmake-eval",
+    "/blog/2020-11-24-why-so-hard-tmux-copy-paste",
+    "/blog/2020-11-25-remote-start-vm",
+    "/blog/2020-11-26-volume-mount-home",
+    "/blog/2020-12-13-why-so-hard-building-firmware-without-gnu",
+    "/blog/2020-12-20-process-who-is-it-good-for",
+    "/blog/2020-12-26-why-so-hard-osx-ssh-access",
+    "/blog/2020-12-27-a-simple-busybox-system",
+    "/blog/2021-01-08-low-level-debuggers",
+    "/blog/2021-01-16-why-so-hard-qemu-user-network-and-busybox",
+    "/blog/2021-01-23-linux-kernel-entropy",
+    "/blog/2021-02-01-componetized-docker",
+    "/blog/2021-02-03-user-config",
+    "/blog/2021-02-04-python-minification",
+    "/blog/2021-02-16-python-plugin-pattern",
+    "/blog/2021-02-17-python-workspace-pattern",
+    "/blog/2021-02-28-openid-rubegoldberg",
+    "/blog/2021-03-14-venvx",
+    "/blog/2021-03-17-docker-handholding",
+    "/blog/2021-03-19-virtualmachine-to-docker",
+    "/blog/2021-03-31-docker-helper-scripts",
+    "/blog/2021-04-02-ft2232h-rpi4",
+    "/blog/2021-04-19-shellscipt-gethostbyname",
+    "/blog/2021-04-20-multiline-bash-argument",
+    "/blog/2021-05-15-github-jenkins-docker-oh-my",
+    "/blog/2021-05-22-why-so-hard-comfortable-blogging",
+    "/blog/2021-06-11-blog-engine-take-3",
+    "/blog/2021-08-10-uh-oh",
+    "/blog/2021-08-14-playing-with-rpi4-tft",
+    "/blog/2021-08-19-docker-without-volume-mounting",
+    "/blog/2021-08-24-vscode-doesnt-work-in-32bits",
+    "/blog/2021-09-07-getting-started-with-faasd",
+    "/blog/2021-09-10-the-husk-of-a-reference",
+    "/blog/2021-09-18-why-so-hard-testing-with-es6-imports",
+    "/blog/2021-11-04-why-so-hard-buildkit-to-local-registry",
+    "/blog/2021-12-01-motherboard-jerry-rigging",
+    "/blog/2021-12-03-managing-slides-with-mdx",
+    "/blog/2022-02-03-where-did-all-the-space-go",
+    "/blog/2022-02-04-raspberry-pi-4-usb-c-fallout",
+    "/blog/2022-03-04-raspberry-pi-4-i2c-without-drivers",
+    "/blog/2022-04-30-static-builds",
+    "/blog/2022-05-01-building-to-the-version-generation",
+    "/blog/2022-09-09-ifconfig-is-dead",
+    "/blog/2022-09-16-translating-useable-pdfs",
+    "/blog/2022-09-23-adfree-blog-comments-giscus",
+    "/blog/2022-11-03-vscode-with-corporate-overlords",
+    "/blog/2022-12-02-building-expo-locally",
+    "/blog/2022-12-02-docker-image-squashing",
+    "/blog/2022-12-15-docker-localhost",
+    "/blog/2022-12-16-conditional-nginx-package-caching",
+    "/blog/2022-12-23-preconfigured-vscode-layout",
+    "/blog/2022/01/02/2022/01/02/pass-on-self-hosted-paas",
+    "/blog/2023-01-06-password-manager-ground-rules",
+    "/blog/2023-01-28-sudo-with-ssh-keys",
+    "/blog/2023-02-03-vinnies-kubernetes-overview",
+    "/blog/2023-02-04-vinnies-single-node-paas",
+    "/blog/2023-02-05-inspecting-kubernetes",
+    "/blog/2023-06-02-k3s-coredns-issue",
+    "/blog/2023-09-15-infection-of-2fa",
+    "/blog/2024-01-03-vmware-17-networking",
+    "/blog/2024-01-05-caddy-is-better",
+    "/blog/2024-03-15-auto-start",
+    "/blog/2024-03-31-full-packet-capture",
+    "/blog/2024-04-27-scp-bg3-saves",
+    "/blog/2024-05-24-self-extracting-tarfiles",
+    "/blog/2024-06-21-gitsops-is-not-trivial",
+    "/blog/2024-06-29-controlling-vscode-from-tmux",
+    "/blog/2025-01-07-debian-static-ips",
+    "/blog/2025-01-11-neovim-is-meh",
+    "/blog/2025-05-08-ipv4-preferred-over-ipv6",
+    "/blog/2025-06-09-portable-tmux-and-nvim",
+    "/blog/2025-06-16-partial-json-parsing",
+    "/blog/2025-06-29-desktop-managers-overrated",
+    "/blog/2025-08-03-managing-neovim",
+    "/blog/2025-08-04-not-a-socket-ssh-noise.md",
+    "/blog/2025-10-06-python-repl",
+    "/blog/2025-10-13-python-repl",
+    "/blog/2025-11-26-plasma-wayland-window-management",
+    "/blog/2025-11-27-peeking-at-others-toolboxes",
+    "/blog/2026-02-02-better-do-file",
+    "/blog/2026-02-18-firecracker-faster-huh-how-why",
+    "/blog/2026-04-17-purging-snap-forever",
+    "/blog/archive",
+    "/blog/page/10",
+    "/blog/page/11",
+    "/blog/page/2",
+    "/blog/page/3",
+    "/blog/page/4",
+    "/blog/page/5",
+    "/blog/page/6",
+    "/blog/page/7",
+    "/blog/page/8",
+    "/blog/page/9",
+    "/blog/shared-python-states-and-repl",
+    "/docs/AndroidApplicationAnalysis/additional-topics",
+    "/docs/AndroidApplicationAnalysis/aosp",
+    "/docs/AndroidApplicationAnalysis/building-an-apk",
+    "/docs/AndroidApplicationAnalysis/change-release-apk",
+    "/docs/AndroidApplicationAnalysis/dalvik-debugger",
+    "/docs/AndroidApplicationAnalysis/dynamic-with-frida",
+    "/docs/AndroidApplicationAnalysis/dynamic-with-jdwp",
+    "/docs/AndroidApplicationAnalysis/initial-app-inspect",
+    "/docs/AndroidApplicationAnalysis/initial-platform-inspect",
+    "/docs/AndroidApplicationAnalysis/purpose",
+    "/docs/AndroidApplicationAnalysis/realistic-use-case",
+    "/docs/AndroidApplicationAnalysis/setup-adb-environment",
+    "/docs/AndroidApplicationAnalysis/setup-emulator",
+    "/docs/AndroidApplicationAnalysis/sniffing-app-net-traffic",
+    "/docs/AndroidApplicationAnalysis/static-apk-analysis",
+    "/docs/Collections/BinaryAnalysis",
+    "/docs/Collections/CLISnippets/Kubernetes",
+    "/docs/Collections/CLISnippets/OpenSSL",
+    "/docs/Collections/CLISnippets/Overview",
+    "/docs/Collections/CLISnippets/gitacp",
+    "/docs/Collections/ContainerImages/Overview",
+    "/docs/Collections/Containers",
+    "/docs/Collections/CopiedGists/arm-on-qemu-for-debian-ubuntu",
+    "/docs/Collections/CopiedGists/save-web-crypto-keys-indexeddb",
+    "/docs/Collections/CopiedGists/self-publishing-notes",
+    "/docs/Collections/CopiedGists/self-signed-cert-with-root-ca",
+    "/docs/Collections/CopiedGists/simple-python3-debug-server",
+    "/docs/Collections/Gists",
+    "/docs/Collections/LearningUnreal",
+    "/docs/Collections/MarkupLanguageTools",
+    "/docs/Collections/Overview",
+    "/docs/Collections/Systems/RPi4Raspian/overview",
+    "/docs/Collections/Systems/RPi4Raspian/uboot",
+    "/docs/Collections/Systems/WRT54GS_OpenWRT/overview",
+    "/docs/Collections/Systems/overview",
+    "/docs/Collections/TerminalConfigurations/BashConfigurations",
+    "/docs/Collections/TerminalConfigurations/DebianConfigurations",
+    "/docs/Collections/TerminalConfigurations/GitConfigurations",
+    "/docs/Collections/TerminalConfigurations/TmuxConfigurations",
+    "/docs/Collections/TerminalConfigurations/VimConfigurations",
+    "/docs/Collections/TerminalConfigurations/YaziConfiguration",
+    "/docs/Collections/ToolsAndTechnique/AutoStart",
+    "/docs/Collections/ToolsAndTechnique/Commenting",
+    "/docs/Collections/ToolsAndTechnique/CorneKeyboard",
+    "/docs/Collections/ToolsAndTechnique/DockerDevEnvBoilerplate",
+    "/docs/Collections/ToolsAndTechnique/DownloadingUrls",
+    "/docs/Collections/ToolsAndTechnique/Emulation/ARM32",
+    "/docs/Collections/ToolsAndTechnique/Emulation/ARM64",
+    "/docs/Collections/ToolsAndTechnique/Emulation/Approaches",
+    "/docs/Collections/ToolsAndTechnique/Emulation/Firmadyne",
+    "/docs/Collections/ToolsAndTechnique/Emulation/MIPS32",
+    "/docs/Collections/ToolsAndTechnique/Emulation/Overview",
+    "/docs/Collections/ToolsAndTechnique/GenerationalCompilation",
+    "/docs/Collections/ToolsAndTechnique/Godot4-isms",
+    "/docs/Collections/ToolsAndTechnique/Hypervisors",
+    "/docs/Collections/ToolsAndTechnique/NvmOnWindows",
+    "/docs/Collections/ToolsAndTechnique/OfflineVSCodeServerInstall",
+    "/docs/Collections/ToolsAndTechnique/Overview",
+    "/docs/Collections/ToolsAndTechnique/RancherSetup",
+    "/docs/Collections/ToolsAndTechnique/ToolchainMap",
+    "/docs/Collections/ToolsAndTechnique/Toolchains/GNU",
+    "/docs/Collections/ToolsAndTechnique/Toolchains/LLVM",
+    "/docs/Collections/ToolsAndTechnique/Toolchains/MSVC",
+    "/docs/Collections/ToolsAndTechnique/Toolchains/Overview",
+    "/docs/Collections/ToolsAndTechnique/UbuntuInstallNotes",
+    "/docs/Collections/ToolsAndTechnique/VirtualBoxService",
+    "/docs/Collections/ToolsAndTechnique/WhereIsMyData",
+    "/docs/Collections/ToolsAndTechnique/WindowsInstallNotes",
+    "/docs/EmbeddedSystemsAnalysis/Application/Overview",
+    "/docs/EmbeddedSystemsAnalysis/Application/TheStory",
+    "/docs/EmbeddedSystemsAnalysis/Application/TheStory2",
+    "/docs/EmbeddedSystemsAnalysis/Application/TheStory3",
+    "/docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/EndUserFunctionality",
+    "/docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/Overview",
+    "/docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/RadioEmissionAnalysis",
+    "/docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/UnrestrictedAccess",
+    "/docs/EmbeddedSystemsAnalysis/BehavioralAnalysis/WiredNetworkAnalysis",
+    "/docs/EmbeddedSystemsAnalysis/Firmware/ARM926EJ-S",
+    "/docs/EmbeddedSystemsAnalysis/Firmware/ARMv5TEJBoot",
+    "/docs/EmbeddedSystemsAnalysis/Firmware/Analysis",
+    "/docs/EmbeddedSystemsAnalysis/Firmware/Architectures",
+    "/docs/EmbeddedSystemsAnalysis/Firmware/BareMetalBinary",
+    "/docs/EmbeddedSystemsAnalysis/Firmware/CortexA72",
+    "/docs/EmbeddedSystemsAnalysis/Firmware/Integration",
+    "/docs/EmbeddedSystemsAnalysis/Firmware/Overview",
+    "/docs/EmbeddedSystemsAnalysis/HardwareInternals/DigitalLogic",
+    "/docs/EmbeddedSystemsAnalysis/HardwareInternals/JtagAccess",
+    "/docs/EmbeddedSystemsAnalysis/HardwareInternals/Memory",
+    "/docs/EmbeddedSystemsAnalysis/HardwareInternals/OpenOCDWithRpi4",
+    "/docs/EmbeddedSystemsAnalysis/HardwareInternals/PinConfiguration",
+    "/docs/EmbeddedSystemsAnalysis/HardwareInternals/PracticalEE",
+    "/docs/EmbeddedSystemsAnalysis/HardwareInternals/SPI",
+    "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/DigitalSignals",
+    "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/I2C",
+    "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/I2CLab",
+    "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/Overview",
+    "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/Power",
+    "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/SerialAccess",
+    "/docs/EmbeddedSystemsAnalysis/HardwareSignalsAnalysis/SerialAccessLab",
+    "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/Disassembly",
+    "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/ExampleExternalAnalysis",
+    "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/ExampleInternalAnalysis",
+    "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/External_Analysis",
+    "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/Handling_Hardware",
+    "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/InternalVisualInspection",
+    "/docs/EmbeddedSystemsAnalysis/InitialVisualAnalysis/Overview",
+    "/docs/EmbeddedSystemsAnalysis/Meta/Agenda",
+    "/docs/EmbeddedSystemsAnalysis/Meta/FeedbackToAddress",
+    "/docs/EmbeddedSystemsAnalysis/Meta/HowToRead",
+    "/docs/EmbeddedSystemsAnalysis/Meta/Labs",
+    "/docs/EmbeddedSystemsAnalysis/Meta/LearningStrategies",
+    "/docs/EmbeddedSystemsAnalysis/Meta/MaterialList",
+    "/docs/EmbeddedSystemsAnalysis/Meta/Overview",
+    "/docs/EmbeddedSystemsAnalysis/Meta/Pre-requisites",
+    "/docs/EmbeddedSystemsAnalysis/Meta/SoftwareTools",
+    "/docs/EmbeddedSystemsAnalysis/Overview",
+    "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/BuildingARootfs",
+    "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/BuildingAToolchain",
+    "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/GnuToolchain",
+    "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/Overview",
+    "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/PhysicalMemory",
+    "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/SystemIo",
+    "/docs/EmbeddedSystemsAnalysis/SystemLevelSoftware/Toolchains",
+    "/docs/GitOpsDrivenStack/initial/os_install",
+    "/docs/GitOpsDrivenStack/initial/services/baselined",
+    "/docs/GitOpsDrivenStack/initial/services/caddy",
+    "/docs/GitOpsDrivenStack/initial/services/dnsmasq",
+    "/docs/GitOpsDrivenStack/initial/services/gitea",
+    "/docs/GitOpsDrivenStack/initial/services/overview",
+    "/docs/GitOpsDrivenStack/initial/services/words",
+    "/docs/GitOpsDrivenStack/manual/docusaurus",
+    "/docs/GitOpsDrivenStack/manual/firstcicd",
+    "/docs/GitOpsDrivenStack/manual/gitearunners",
+    "/docs/GitOpsDrivenStack/manual/philosophy",
+    "/docs/GitOpsDrivenStack/plan",
+    "/docs/Inform",
+    "/docs/ProblemBook/Overview",
+    "/docs/Stream",
+    "/docs/ThirdParty/Overview",
+    "/docs/story",
+    "/journal",
+    "/journal/2026-02-02",
+    "/journal/2026-02-06",
+    "/journal/2026-02-18",
+    "/journal/2026-02-21",
+    "/journal/2026-02-23",
+    "/journal/2026-04-10",
+    "/journal/2026-04-12",
+    "/journal/2026-04-17",
+    "/journal/2026-04-24",
+    "/journal/2026-04-26",
+    "/journal/2026-04-27",
+    "/journal/2026-04-28",
+    "/journal/2026-04-29",
+    "/journal/2026-05-01",
+    "/journal/2026-05-04",
+    "/journal/2026-05-06",
+    "/journal/2026-06-12",
+    "/journal/2026/06/13/2026/06/",
+    "/journal/archive",
+    "/journal/page/2",
+    "/markdown-page"
+  ]
+}

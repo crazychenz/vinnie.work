@@ -1,0 +1,20 @@
+---
+// Component form of the comments tag, for use from .astro pages/layouts.
+// In Markdown/MDX content just write `<Comments />` — no import needed; the
+// integration's Markdown plugin replaces the tag at build time.
+import { placeholderHtml } from './shared.ts';
+
+interface Props {
+  term?: string;
+  mapping?: string;
+  category?: string;
+  categoryId?: string;
+  inputPosition?: 'top' | 'bottom';
+  lang?: string;
+}
+const html = placeholderHtml(
+  Object.fromEntries(Object.entries(Astro.props).filter(([, v]) => v != null).map(([k, v]) => [k, String(v)])),
+);
+---
+
+<Fragment set:html={html} />

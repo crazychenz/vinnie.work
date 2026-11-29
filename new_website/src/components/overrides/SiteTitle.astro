@@ -1,0 +1,19 @@
+---
+// Site title/logo followed by the top-level nav links (desktop). On small
+// screens the links move into the mobile menu (MobileMenuFooter override).
+import Default from '@astrojs/starlight/components/SiteTitle.astro';
+import NavLinks from '../NavLinks.astro';
+---
+
+<div class="vw-title sl-flex">
+  <Default />
+  <NavLinks desktopOnly />
+</div>
+
+<style>
+  .vw-title {
+    align-items: center;
+    gap: 2rem;
+    min-width: 0;
+  }
+</style>

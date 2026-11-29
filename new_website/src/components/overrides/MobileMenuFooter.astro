@@ -1,0 +1,21 @@
+---
+// Mobile menu: the nav links (hidden in the header on small screens), then defaults.
+import Default from '@astrojs/starlight/components/MobileMenuFooter.astro';
+import NavLinks from '../NavLinks.astro';
+---
+
+<NavLinks class="vw-mobile-nav" />
+<Default />
+
+<style>
+  /* Only needed where the header hides them (below 50rem). */
+  @media (min-width: 50rem) {
+    .vw-mobile-nav {
+      display: none;
+    }
+  }
+  .vw-mobile-nav {
+    padding-block: 1rem;
+    border-top: 1px solid var(--sl-color-gray-6);
+  }
+</style>
