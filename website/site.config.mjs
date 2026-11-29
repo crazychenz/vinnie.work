@@ -1,3 +1,4 @@
+//
 // Deploy-specific values live here, not in astro.config.mjs, so the project
 // can move (repo path, host) without code changes. Every value can be
 // overridden by an environment variable — see .env.example.
