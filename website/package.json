@@ -1,47 +1,29 @@
 {
-  "name": "website-3-9",
-  "version": "0.0.0",
+  "name": "vinnie-work-site",
+  "type": "module",
+  "version": "0.0.1",
   "private": true,
+  "workspaces": ["packages/*"],
   "scripts": {
-    "docusaurus": "docusaurus",
-    "start": "docusaurus start",
-    "build": "docusaurus build",
-    "swizzle": "docusaurus swizzle",
-    "deploy": "docusaurus deploy",
-    "clear": "docusaurus clear",
-    "serve": "docusaurus serve",
-    "write-translations": "docusaurus write-translations",
-    "write-heading-ids": "docusaurus write-heading-ids"
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "node scripts/check-no-react.mjs && astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "migrate": "node scripts/migrate.mjs",
+    "verify": "node scripts/verify-urls.mjs && node scripts/verify-comments.mjs",
+    "test": "node --test \"packages/astro-giscus-comments/test/*.test.ts\""
   },
   "dependencies": {
-    "@cmfcmf/docusaurus-search-local": "^2.0.1",
-    "@docusaurus/core": "3.9.1",
-    "@docusaurus/preset-classic": "3.9.1",
-    "@giscus/react": "^3.1.0",
-    "@mdx-js/react": "^3.0.0",
-    "clsx": "^2.0.0",
-    "prism-react-renderer": "^2.3.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-player": "^3.3.3"
+    "@astrojs/markdown-remark": "7.3.9",
+    "@astrojs/mdx": "8.1.6",
+    "@astrojs/starlight": "0.43.1",
+    "astro": "7.4.1",
+    "astro-giscus-comments": "*",
+    "sharp": "0.34.5",
+    "starlight-auto-sidebar": "0.4.1",
+    "starlight-blog": "0.30.2",
+    "starlight-links-validator": "0.27.0"
   },
-  "devDependencies": {
-    "@docusaurus/module-type-aliases": "3.9.1",
-    "@docusaurus/types": "3.9.1"
-  },
-  "browserslist": {
-    "production": [
-      ">0.5%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 3 chrome version",
-      "last 3 firefox version",
-      "last 5 safari version"
-    ]
-  },
-  "engines": {
-    "node": ">=20.0"
-  }
+  "engines": { "node": ">=22" }
 }
