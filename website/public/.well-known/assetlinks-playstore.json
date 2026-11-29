@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "work.vinnie.android.twa",
+      "sha256_cert_fingerprints": [
+        "E9:8E:62:4C:17:C0:AE:FB:CD:58:CA:FE:E2:0C:AA:B5:19:26:F0:CC:2A:09:8C:CA:47:68:3D:55:80:39:7D:7E"
+      ]
+    }
+  }
+]
