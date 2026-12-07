@@ -7,8 +7,6 @@ date: 2026-11-27
 
 In software engineering there are usually two things we're designing for: users and machines. A website landing page or dashboard is typically something for a user. A RESTful endpoint or backend process is for a machine. There is also a sort of middle ground where we develop things for developers. The binary libraries themselves are usually for machines via compilers, linkers, and loaders. The library API (e.g. the headers and interfaces) are for the developers. With LLMs able to understand those developer APIs, its interesting to consider if there is value in writing a human usable API going forward or do I simply slop together an LLM generated API because there is little harm to humans in doing so. After all, I don't unit test the compiler, linker, or assembler. (To a much lesser extent) compilers look like slop to me when I read the disassembly. I would never have organized the assembly that way!
 
-<!-- excerpt -->
-
 In the following, I'm simply unloading some thoughts on use of "Large Language Models" (LLMs) or what the unintiated or lazy refer to as "Artificial Intelligence" (AI):
 
 - Its not intelligence, its knowledge.
@@ -17,6 +15,8 @@ In the following, I'm simply unloading some thoughts on use of "Large Language M
 - A Matter Of Taste
 - Glorified Gambling?
 - When using an LLM is wrong.
+
+<!-- excerpt -->
 
 ## Its Not Intelligence, Its Knowledge!
 
