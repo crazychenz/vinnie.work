@@ -1,6 +1,6 @@
 ---
 title: Artificial Analysis Intelligence Index
-slug: docs/ProblemBook/Overview
+slug: docs/KnowledgeQuery/aa_index
 sidebar:
   order: 1
 ---
