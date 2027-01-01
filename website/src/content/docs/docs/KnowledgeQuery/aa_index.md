@@ -2,12 +2,12 @@
 title: Artificial Analysis Intelligence Index
 slug: docs/KnowledgeQuery/aa_index
 sidebar:
-  order: 1
+  order: 2
 ---
 
 ## My Processed Model Comparison
 
-**Based on AA Index 5.1.1:**
+**Based on [AA Index](https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index) 5.1.1:**
 
 ```text
                                         name  idx   in   out  ops  eng
